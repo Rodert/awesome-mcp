@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23T08:50:35.438155",
-  "total": 5790,
+  "last_updated": "2026-12-21T20:24:29+00:00",
+  "total": 5791,
   "projects": [
     {
       "name": "rea",
@@ -120874,6 +120874,30 @@
       "category": "servers",
       "owner": "sydasif",
       "archived": false
+    },
+    {
+      "archived": false,
+      "created_at": "2026-03-08T20:40:50Z",
+      "description": "Seedance video MCP server for submitting text and reference-image video jobs and retrieving results by task ID through the metered Ace Data Cloud API.",
+      "full_name": "AceDataCloud/SeedanceMCP",
+      "language": "Python",
+      "name": "SeedanceMCP",
+      "owner": "AceDataCloud",
+      "stars": 24,
+      "topics": [
+        "acedatacloud",
+        "ai-video",
+        "developer-tools",
+        "gemini-cli-extension",
+        "mcp-server",
+        "model-context-protocol",
+        "seedance",
+        "seedance-video",
+        "video-generation"
+      ],
+      "updated_at": "2026-12-20T03:58:47Z",
+      "url": "https://github.com/AceDataCloud/SeedanceMCP",
+      "category": "servers"
     },
     {
       "name": "nlweb-net",
